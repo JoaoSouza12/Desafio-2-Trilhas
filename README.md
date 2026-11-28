@@ -84,11 +84,3 @@ Pré-requisito: ter o [Dart SDK](https://dart.dev/get-dart) (3.0 ou superior) in
    dart test
    ```
 
----
-
-## Uso de Inteligência Artificial
-
-- **Como a IA ajudou:** Auxiliou na estruturação inicial do projeto em Dart (`bin/`, `lib/` e `test/`), na modelagem da classe `Pergunta` e do enum `Dificuldade`, na elaboração do banco de perguntas por nível de dificuldade e na configuração do ambiente Dart SDK.
-- **O que foi adaptado:** Foi definido o tema **Tecnologia, Programação & Mobile**, escolhida a funcionalidade extra de **níveis de dificuldade (Fácil, Médio, Difícil e Todos os níveis)**, personalizada a documentação do projeto e organizada a estrutura de commits incrementais.
-- **Como o resultado foi verificado:** O projeto foi validado executando `dart pub get`, `dart analyze` (sem avisos ou erros), `dart test` (6 testes unitários aprovados) e testes interativos com `dart run` no terminal verificando respostas corretas, incorretas, letras maiúsculas/minúsculas, entradas vazias/inválidas e a pontuação final.
-
