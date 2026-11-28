@@ -1,0 +1,11 @@
+name: quiz_tech
+description: Quiz de terminal em Dart sobre Tecnologia, Programação & Mobile (Desafio 2 - Mais Robotic).
+version: 1.0.0
+
+environment:
+  sdk: ^3.0.0
+
+dev_dependencies:
+  lints: ^4.0.0
+  test: ^1.24.0
+

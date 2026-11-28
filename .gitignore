@@ -1,0 +1,11 @@
+# Arquivos gerados pelo Dart e ferramentas de pub
+.dart_tool/
+.packages
+build/
+pubspec.lock
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
